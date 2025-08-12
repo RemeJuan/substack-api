@@ -112,7 +112,7 @@ describe('SubstackClient - Global Post Endpoint', () => {
       const requestInit = fetchCall[1] as RequestInit
       expect(requestInit.headers).toEqual(
         expect.objectContaining({
-          Cookie: 'connect.sid=test-api-key',
+          Cookie: 'substack.sid=test-api-key',
           'Content-Type': 'application/json'
         })
       )

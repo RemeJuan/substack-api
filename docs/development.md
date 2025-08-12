@@ -57,11 +57,11 @@ SUBSTACK_API_KEY=your-connect-sid-cookie-value
 SUBSTACK_HOSTNAME=example.substack.com
 ```
 
-To get your connect.sid cookie value:
+To get your substack.sid cookie value:
 1. Login to Substack in your browser
 2. Open Developer Tools (F12)
 3. Go to Application/Storage → Cookies → `https://substack.com`
-4. Copy the `connect.sid` value
+4. Copy the `substack.sid` value
 
 ## Project Structure
 
